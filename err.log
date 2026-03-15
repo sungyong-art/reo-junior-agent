@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "C:\Users\UserK\sungyong\Reo Junior Agent\youtube_cashcow_bot.py", line 11, in <module>
+    from google import genai
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\__init__.py", line 18, in <module>
+    from . import interactions
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\interactions.py", line 17, in <module>
+    from ._interactions.types import *
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\_interactions\__init__.py", line 20, in <module>
+    from . import types
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\_interactions\types\__init__.py", line 20, in <module>
+    from .tool import Tool as Tool
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\_interactions\types\tool.py", line 23, in <module>
+    from .._utils import PropertyInfo
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\_interactions\_utils\__init__.py", line 18, in <module>
+    from ._utils import (
+    ...<28 lines>...
+    )
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\_interactions\_utils\_utils.py", line 40, in <module>
+    from .._types import Omit, NotGiven, FileTypes, HeadersLike
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\google\genai\_interactions\_types.py", line 49, in <module>
+    import httpx
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\__init__.py", line 2, in <module>
+    from ._api import delete, get, head, options, patch, post, put, request, stream
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_api.py", line 4, in <module>
+    from ._client import Client
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 30, in <module>
+    from ._transports.default import AsyncHTTPTransport, HTTPTransport
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 30, in <module>
+    import httpcore
+  File "C:\Users\UserK\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\__init__.py", line 139, in <module>
+    setattr(__locals[__name], "__module__", "httpcore")  # noqa
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'typing.Union' object has no attribute '__module__' and no __dict__ for setting new attributes. Did you mean: '__reduce__'?
+
+---
